@@ -1,0 +1,32 @@
+{
+  "name": "codex-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency diagnostic & fix CLI for OpenAI Codex CLI and VS Code extension: checks logs_2.sqlite SSD wear (PR #29432), VS Code socks5h/undici TLS spam (PR #460), OAuth localhost:1455 NO_PROXY, and /v1/responses config.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "codex-doctor": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node ./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "keywords": [
+    "codex",
+    "codex-cli",
+    "openai",
+    "vscode",
+    "ssd",
+    "socks5h",
+    "diagnostics",
+    "responses-api"
+  ],
+  "homepage": "https://rullm.org/qa/codex-cli-vscode-1455-socks5h-37tb-ssd/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kasaraexp/codex-doctor.git"
+  }
+}
